@@ -8,8 +8,8 @@ A small personal text dataset containing original written narratives and message
 
 | File              | Description |
 |-------------------|-------------|
-| `aladin-bank.txt` | Short narrative about dealing with a Bank Aladin-related tax penalty (SPT), use of GoPay, and hopes of reaching the OJK regulator. Includes both a personal and a partially anonymized version. |
-| 'science-soft.txt' | contacting science theme programmer team or group regarding development cooperation and using ai art developer team as potential colaborative group or community |
+| aladin-bank.txt | Short narrative about dealing with a Bank Aladin-related tax penalty (SPT), use of GoPay, and hopes of reaching the OJK regulator. Includes both a personal and a partially anonymized version. |
+| science-soft.txt | contacting science theme programmer team or group regarding development cooperation and using ai art developer team as potential colaborative group or community |
 
 More samples will be added over time.
 
