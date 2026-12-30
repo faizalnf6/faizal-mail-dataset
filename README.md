@@ -32,3 +32,8 @@ Jombang, East Java, Indonesia
 ## Contributing / Expanding
 
 Feel free to open issues or pull requests if you have suggestions for structure, additional samples (from the same author), formatting (JSONL, etc.), or documentation improvements.
+
+## Preview Video Uniting License
+
+![Judul Video][http://youtube.com/watch?v=3HuKIbuFJHo](http://youtube.com/watch?v=3HuKIbuFJHo)
+
