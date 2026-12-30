@@ -35,5 +35,5 @@ Feel free to open issues or pull requests if you have suggestions for structure,
 
 ## Preview Video Uniting License
 
-![Judul Video][http://youtube.com/watch?v=3HuKIbuFJHo](http://youtube.com/watch?v=3HuKIbuFJHo)
+[![Lesson in Motion](https://img.youtube.com/vi/3HuKIbuFJHo/maxresdefault.jpg)](https://www.youtube.com/watch?v=3HuKIbuFJHo)
 
