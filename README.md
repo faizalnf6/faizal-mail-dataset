@@ -1,6 +1,6 @@
 # faizal-mail-dataset
 
-**Collection of original message / narrative data by Faizal Nurul Firdaus for AI training purposes.**
+**Collection of original message sumarized and anonimity data by Faizal Nurul Firdaus for AI training purposes.**
 
 A small personal text dataset containing original written narratives and messages. Intended as training or fine-tuning material for language models, especially those focused on personal storytelling, Indonesian context, everyday financial/administrative situations, and natural first-person writing.
 
